@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=87dc68ce7bac5479249f63e653a8025b16270ce678268d54fb8df3dd736a7716 -->
+<!-- phil-dev source-sha256=d9690dd1ef4d7367ed9cc5df089d0d97bcf0de54cd6f1a17892ed8a5a641f3a0 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,17 @@
 Tous les changements notables de `phil/barcode-bundle` seront consignés dans ce fichier.
 
 Les mises à jour devraient suivre les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.1.1-alpha - 2026-12-16
+
+### Modifié
+
+- Exige `phil/barcode` 0.2, la version mineure publiée le 2026-12-15, et aucune plus ancienne.
+
+### Sécurité
+
+- Exige `symfony/validator` en 8.2.2 : les versions de sécurité de Symfony du 2026-12-16 corrigent les avis sur les
+  versions antérieures, qui ne sont plus acceptées. Les avis corrigés : `symfony/validator` `CVE-2026-151738` (élevé).
 
 ## 0.1.0-alpha - 2026-12-08
 
