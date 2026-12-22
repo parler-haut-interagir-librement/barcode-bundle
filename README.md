@@ -1,5 +1,7 @@
 # phil/barcode-bundle
 
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/parler-haut-interagir-librement/barcode-bundle/badge)](https://scorecard.dev/viewer/?uri=github.com/parler-haut-interagir-librement/barcode-bundle)
+
 **Barcodes in a Symfony shop: EAN, UPC, ISBN and GS1 codes drawn in Twig, GTIN, UPC, Code 128 and GS1 constraints,
 and a scanner field fed by a handheld scanner or the camera.**
 
@@ -61,7 +63,7 @@ final class Product
 
 ## Requirements
 
-PHP 8.5 or later, Symfony 8.2 or later with its Validator, Twig 3.31.1 or later, and phil/barcode. The scanner field
+PHP 8.5 or later, Symfony 8.2.2 or later with its Validator, Twig 3.32.1 or later, and phil/barcode. The scanner field
 needs Stimulus, through Symfony UX and AssetMapper.
 
 ## Contributing

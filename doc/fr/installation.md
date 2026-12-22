@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=ff134c49ce8ac4f810f4c558efb0c7780229b2b4eed57e42c1725a61ad840c71 -->
+<!-- phil-dev source-sha256=958eaafb3f4687b27e75670e4ec4dab3a3222fe3226d938c8385097c7b7edf3b -->
 # Installation
 
 ```sh
@@ -12,8 +12,8 @@ le bundle dans `config/bundles.php` :
 Phil\BarcodeBundle\PhilBarcodeBundle::class => ['all' => true],
 ```
 
-Le paquet exige PHP 8.5 ou une version plus récente, Symfony 8.2 ou une version plus récente avec son Validator,
-Twig 3.31.1 ou une version plus récente, et phil/barcode. Twig trouve le gabarit du bundle sous `@PhilBarcode` dès que
+Le paquet exige PHP 8.5 ou une version plus récente, Symfony 8.2.2 ou une version plus récente avec son Validator,
+Twig 3.32.1 ou une version plus récente, et phil/barcode. Twig trouve le gabarit du bundle sous `@PhilBarcode` dès que
 TwigBundle est enregistré.
 
 ## Le contrôleur Stimulus

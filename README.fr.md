@@ -1,5 +1,7 @@
-<!-- phil-dev source-sha256=542804ea355385df6e52c69bab6e5910ff6f7258299e6bdb77e5a29314914660 -->
+<!-- phil-dev source-sha256=8c9c6dc68be365631e55bb650603abd3b82f2a8d622b741127c43ceda1420595 -->
 # phil/barcode-bundle
+
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/parler-haut-interagir-librement/barcode-bundle/badge)](https://scorecard.dev/viewer/?uri=github.com/parler-haut-interagir-librement/barcode-bundle)
 
 **Des codes-barres dans une boutique Symfony : codes EAN, UPC, ISBN et GS1 dessinés dans Twig, contraintes GTIN, UPC,
 Code 128 et GS1, et un champ de lecture alimenté par un lecteur à main ou par la caméra.**
@@ -62,7 +64,7 @@ final class Product
 
 ## Prérequis
 
-PHP 8.5 ou une version plus récente, Symfony 8.2 ou une version plus récente avec son Validator, Twig 3.31.1 ou une
+PHP 8.5 ou une version plus récente, Symfony 8.2.2 ou une version plus récente avec son Validator, Twig 3.32.1 ou une
 version plus récente, et phil/barcode. Le champ de lecture exige Stimulus, par Symfony UX et AssetMapper.
 
 ## Contribuer
